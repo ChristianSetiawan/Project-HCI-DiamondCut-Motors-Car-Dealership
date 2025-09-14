@@ -1,0 +1,159 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>DiamondCut Motors</title>
+    <link rel="stylesheet" href="../Home/HomeStyle.css">
+</head>
+<body>
+    <div class="background">
+        <div class="nav-overlay" id="open-nav">
+            <p id="terminate-nav" onclick="terminateOverlay()">X</p>
+            <a class="page-now" href="../Home/Home.html">Home</a>
+            <a class="link-page" href="../Cars/Cars.html">Cars</a>
+            <a class="link-page" href="../Showroom/Showroom.html">Showroom</a>
+            <a class="link-page" href="../About Us/AboutUs.html">About Us</a>
+            <a class="link-page" href="../Login/Login.html">Login</a>
+        </div>
+        <nav class="navbar">
+            <div class="DCM-logo">
+                <a href="../Home/Home.html"><img src="../Assets/Logo/DiamondCut Motors logo.png"></a>
+            </div>
+            <div class="nav-page">
+                <a class="page-now" href="../Home/Home.html">Home</a>
+                <a class="link-page" href="../Cars/Cars.html">Cars</a>
+                <a class="link-page" href="../Showroom/Showroom.html">Showroom</a>
+                <a class="link-page" href="../About Us/AboutUs.html">About Us</a>
+            </div>
+            <div class="login-page">
+                <a class="linkLogin-page" href="../Login/Login.html"><img src="../Assets/Logo/Login logo.png"></a>
+                <p>Login</p>
+            </div>
+            <div class="burger" id="open-overlay" onclick="openOverlay()">
+                <div class="layer"></div>
+                <div class="layer"></div>
+                <div class="layer"></div>
+            </div>
+        </nav>
+
+        <div class="jumbotron-container">
+            <img src="../Assets/HomeJumbotron.jpg">
+            <h1 id="tagline">Beyond the Ordinary</h1>
+        </div>
+        <div class="toptier-container">
+            <div class="sub-titles">
+                <h2>Top Tier Cars</h2>
+            </div>
+            <div class="toptier-galery">
+                <div>
+                    <img src="../Assets/TOP Bugatti Chiron SS.png">
+                </div>
+                <div>
+                    <img src="../Assets/TOP RR PHANTOM.png" >
+                </div>
+                <div>
+                    <img src="../Assets/TOP Porshce Panamera 4.png">
+                </div>
+                <div>
+                    <img src="../Assets/TOP Mercedes Benz S-Class.png">
+                </div>
+            </div>
+        </div>
+        <div class="featured-cars">
+            <div class="sub-titles">
+                <h2>Featured Cars</h2>
+            </div>
+            <div class="slider-container">
+                <div class="image-container">
+                    <div class="image">
+                        <img src="../Assets/Rolls Royce Ghost.jpg">
+                    </div>
+                    <div class="image">
+                        <img src="../Assets/Ferrari-SF90-Stradale.jpeg">
+                    </div>
+                    <div class="image">
+                        <img src="../Assets/Lexus LFA crop.png">
+                    </div>
+                    <div class="image">
+                        <img src="../Assets/Lamborghini-Urus-Graphite-Capsule-1.jpeg">
+                    </div>
+                    <div class="image">
+                        <img src="../Assets/Porsche-Cayenne-2024.jpg">
+                    </div>
+                    <div class="image">
+                        <img src="../Assets/Mercedes Benz S-CLass.jpeg">
+                    </div>
+                </div>
+
+                <div class="buttons">
+                    <div class="btn-previous">
+                        <button id="previous"><</button>
+                    </div>
+                    <div class="btn-next">
+                        <button id="next">></button>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <div class="footer">
+            <div class="page-content-container">
+                <div class="page-contents">
+                    <div class="pages">
+                        <a href="../Home/Home.html">Home</a>
+                    </div>
+                    <div class="page-content">
+                        <p>Top Tier Cars</p>
+                        <p>Featured Cars</p>
+                    </div>
+                </div>
+                <div class="page-contents">
+                    <div class="pages">
+                        <a href="../About Us/AboutUs.html">About Us</a>
+                    </div>
+                    <div class="page-content">
+                        <p>History</p>
+                        <p>Vision</p>
+                        <p>Mission</p>
+                    </div>
+                </div>
+                <div class="page-contents">
+                    <div class="pages">
+                        <a href="../Cars/Cars.html">Cars</a>
+                    </div>
+                    <div class="page-content">
+                        <p>New Cars</p>
+                        <p>Used Cars</p>
+                    </div>
+                </div>
+                <div class="page-contents">
+                    <div class="pages">
+                        <a href="../Showroom/Showroom.html">Showroom</a>
+                    </div>
+                </div>
+                <div class="page-contents">
+                    <div class="pages">
+                        <a href="../Login/Login.html">Login</a>
+                    </div>
+                </div>
+            </div>
+            <div class="social-media-container">
+                <div class="social-medias">
+                    <a>DiamondCut Motors social media:</a>
+                </div>
+                <div class="social-media">
+                    <div class="container-media">
+                        <img src="../Assets/Logo/Instagram Logo.png">
+                        <p>@DiamondCut Motors</p>
+                    </div>
+                    <div class="container-media">
+                        <img src="../Assets/Logo/X Logo.png">
+                        <p>@DiamondCut Motors</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+<script src="../Home/HomeJs.js"></script>
+</body>
+</html>

@@ -1,0 +1,569 @@
+@import url('https://fonts.googleapis.com/css2?family=Sedan+SC&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Libre+Bodoni:ital,wght@0,400..700;1,400..700&display=swap');
+*{
+    margin: 0;
+    padding: 0;
+    font-family: 'Libre Bodoni';
+}
+
+a{
+    color: white;
+    text-decoration: none;
+}
+
+.background{
+    width: 100vw;
+    height: 100%;
+    max-width: 100%;
+    background-image: url(../Assets/Background.jpg);
+    background-position: center;
+}
+
+.DCM-logo img{
+    width: 125px;
+    height: 100px;
+}
+
+.DCM-logo{
+    padding-left: 5vw;
+}
+
+.navbar{
+    position: relative;
+    width: 100vw;
+    max-width: 100%;
+    height: 10vh;
+    margin: auto;
+    padding: 25px 0;
+    display: flex;
+    align-items: center;
+    justify-content:space-between;
+    background-image: url(../Assets/Background.jpg);
+    background-size: cover;
+    background-position: center;
+}
+
+.nav-page{
+    display: flex;
+    flex-direction: row;
+    gap: 4rem;
+}
+
+.page-now{
+    font-size: 30px;
+    color: white;
+    transition: all 0.4;
+    position: relative;
+}
+
+.page-now::after{
+    content: '';
+    height: 2px;
+    width: 100%;
+    background-color: white;
+    position: absolute;
+    left: 0;
+    bottom: -5px;
+    opacity: 1;
+}
+
+.link-page{
+    font-size: 30px;
+    color: gray;
+    transition: all 0.4s;
+    position: relative;
+}
+
+.link-page::after{
+    content: '';
+    height: 2px;
+    width: 100%;
+    background-color: white;
+    position: absolute;
+    left: 0;
+    bottom: -5px;
+    opacity: 0;
+    transition: all 0.4s;
+    pointer-events: none;
+    box-shadow: 0 0 5px white,
+    0 0 10px white,
+    0 0 20px white,
+    0 0 30px white;
+}
+
+.link-page:hover{
+    color: white;
+}
+
+.link-page:hover::after{
+    opacity: 1;
+}
+
+.linkLogin-page img{
+    width: 85px;
+    height: auto;
+    border: solid rgba(255, 255, 255, 0);
+    border-radius: 50%;
+    transition: 0.4s;
+}
+
+.login-page{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    padding-right: 5vw;
+    color: white;
+    font-size: 17px;
+    margin: 0;
+}
+
+.linkLogin-page img:hover{
+    width: 90px;
+    height: auto;
+    border: solid white;
+    box-shadow: 0 0 5px white,
+    0 0 10px white,
+    0 0 20px white,
+    0 0 30px white;
+}
+
+.jumbotron-container{
+    width: 100vw;
+    max-width: 100%;
+    position: relative;
+}
+.jumbotron-container img{
+    width: 100vw;
+    height: 100vh;
+    max-width: 100%;
+    max-height: 100%;
+    object-fit: cover;
+    filter: brightness(60%);
+}
+
+#tagline{
+    position: absolute;
+    color: white;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%,-50%);
+    font-size: 60px;
+    font-family: 'Sedan SC';
+    text-decoration: underline;
+}
+
+.toptier-container{
+    width: 100vw;
+    max-width: 100%;
+    margin: 150px 0;
+    height: 100%;
+}
+
+.sub-titles{
+    display: flex;
+    border: 2px  solid white;
+    padding: 15px;
+    margin: auto;
+    margin-bottom: 50px;
+    height: auto;
+    width: 200px;
+    justify-content: center;
+    border-radius: 15px;
+    font-family: 'Sedan SC';
+    text-decoration: underline;
+    color: white;
+    box-shadow: 0 0 5px white,
+    0 0 10px white,
+    0 0 20px white,
+    0 0 30px white;
+}
+
+.toptier-galery img{
+    width: 700px;
+    height: 305px;
+    object-fit: cover;
+}
+
+.toptier-galery{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 4rem;
+}
+
+.featured-cars{
+    height: 100%;
+    padding-bottom: 180px;
+}
+
+.slider-container{
+    width: 1750px;
+    max-width: 100vw;
+    height: 750px;
+    margin: auto;
+    position: relative;
+    overflow: hidden;
+}
+
+.image-container{
+    display: flex;
+    position: absolute;
+    top: 0;
+    left: 0;
+    z-index: 0;
+    width: max-content;
+    height: 100%;
+    transition: 1s;
+}
+
+.image-container img{
+    width: 1750px;
+    max-width: 100vw;
+    height: 750px;
+    object-fit: cover;
+}
+
+.buttons{
+    display: flex;
+    position: absolute;
+    top: 45%;
+    left: 2.5%;
+    width: 95%;
+    justify-content: space-between;
+    border-radius: 50%;
+    border: none;
+}
+
+.buttons button{
+    z-index: 3;
+    width: 50px;
+    height: 50px;
+    border-radius: 50%;
+    background-color: rgba(255, 255, 255, 0.26);
+    color: white;
+    border: none;
+    font-weight: bold;
+}
+
+.btn-previous{
+    border-radius: 50%;
+    transition: 0.5s ease-in-out;
+}
+
+.btn-previous:hover{
+    border-radius: 50%;
+    background-color: gray;
+    box-shadow: 0 0 5px white,
+    0 0 10px white,
+    0 0 20px white,
+    0 0 30px white;
+}
+
+.btn-next{
+    border-radius: 50%;
+    transition: 0.5s ease-in-out;
+}
+
+.btn-next:hover{
+    border-radius: 50%;
+    background-color: gray;
+    box-shadow: 0 0 5px white,
+    0 0 10px white,
+    0 0 20px white,
+    0 0 30px white;
+}
+
+.footer{
+    width: 100%;
+    height: 100%;
+    position: relative;
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
+    padding-top: 2rem;
+    padding-bottom: 2rem;
+    background: linear-gradient(rgb(146, 146, 146), rgb(65, 64, 64));
+}
+
+.page-content-container{
+    display: flex;
+    flex-direction: row;
+    gap: 5rem;
+    padding-right: 50px;
+}
+
+.pages{
+    font-size: 20px;
+    text-decoration: underline;
+    padding-bottom: 10px;
+}
+
+.page-contents{
+    height: auto;
+    color: white;
+}
+
+.social-media-container{
+    color: white;
+    padding-left: 30px;
+    border-left: solid white;
+}
+
+.social-medias{
+    font-size: 20px;
+    padding-bottom: 10px;
+}
+
+.container-media img{
+    width: 30px;
+    padding-right: 10px;
+}
+
+.container-media{
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+}
+
+#open-nav{
+    width: 100vw;
+    max-width: 100%;
+    height: 100vh;
+    display: none;
+    justify-content: center;
+    background-color: rgb(0, 0, 0);
+    position: sticky;
+    top: 0;
+}
+
+#terminate-nav{
+    cursor: pointer;
+    padding-bottom: 35px;
+    font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+}
+
+.burger{
+    display: none;
+}
+
+@media screen and (max-width: 1000px){
+    .navbar{
+        position: absolute;
+    }
+    
+    .DCM-logo,
+    .nav-page,
+    .login-page{
+        display: none;
+    }
+
+    .nav-overlay{
+        padding: 20px;
+    }
+
+    #terminate-nav{
+        color: white;
+        font-size: 30px;
+    }
+
+    #open-nav{
+        display: flex;
+        flex-direction: column;
+        z-index: 5;
+        gap: 10px;
+    }
+
+    .burger{
+        display: flex;
+        flex-direction: column;
+        gap: 7px;
+        z-index: 10;
+        padding-left: 10%;
+    }
+
+    .layer{
+        width: 30px;
+        height: 3px;
+        background-color: white;
+    }
+    
+    .page-now::after{
+        width: 30%;
+        bottom: 2px;
+    }
+    
+    .link-page::after{
+        width: 30%;
+        bottom: 2px;
+    }
+    
+    .link-page:hover{
+        color: white;
+    }
+    
+    .link-page:hover::after{
+        opacity: 1;
+    }
+
+    .footer{
+        flex-direction: column;
+    }
+    .pages{
+        font-size: 15px;
+    }
+    
+    .page-contents{
+        display: flex;
+        flex-direction: column;
+        margin: 20px;
+    }
+    
+    .social-media-container{
+        display: flex;
+        flex-direction: column;
+        margin: 20px 0px;
+        padding-left: 15px;
+        border-left: none;
+    }
+    
+    .social-medias{
+        font-size: 15px;
+    }
+    
+    .social-media{
+        font-size: 12px;
+    }
+
+    .container-media img{
+        width: 25px;
+    }
+
+    .container-media{
+        display: flex;
+        flex-direction: column;
+    }
+    
+    .page-content{
+        font-size: 12px;
+    }
+}
+
+@media screen and (max-width: 768px){
+    .navbar{
+        position: absolute;
+    }
+    
+    .DCM-logo,
+    .nav-page,
+    .login-page{
+        display: none;
+    }
+
+    .nav-overlay{
+        padding: 20px;
+    }
+
+    #terminate-nav{
+        color: white;
+        font-size: 30px;
+    }
+
+    #open-nav{
+        display: flex;
+        flex-direction: column;
+        z-index: 5;
+        gap: 10px;
+    }
+
+    .burger{
+        display: flex;
+        flex-direction: column;
+        gap: 7px;
+        z-index: 10;
+        padding-left: 10%;
+    }
+
+    .layer{
+        width: 30px;
+        height: 3px;
+        background-color: white;
+    }
+    
+    .page-now::after{
+        width: 30%;
+        bottom: 2px;
+    }
+    
+    .link-page::after{
+        width: 30%;
+        bottom: 2px;
+    }
+    
+    .link-page:hover{
+        color: white;
+    }
+    
+    .link-page:hover::after{
+        opacity: 1;
+    }
+
+    .footer{
+        flex-direction: column;
+        justify-content: center;
+        text-align: center;
+    }
+
+    .page-content-container{
+        display: flex;
+        flex-direction: column;
+        gap: 1rem;
+    }
+
+    .pages{
+        font-size: 17px;
+    }
+    
+    .page-contents{
+        display: flex;
+        flex-direction: column;
+        margin: 20px;
+    }
+    
+    .social-media-container{
+        display: flex;
+        flex-direction: column;
+        padding-left: 15px;
+        border-left: none;
+    }
+    
+    .social-medias{
+        font-size: 17px;
+    }
+    
+    .social-media{
+        font-size: 14px;
+    }
+
+    .container-media img{
+        width: 25px;
+    }
+
+    .container-media{
+        display: flex;
+        flex-direction: column;
+    }
+    
+    .page-content{
+        font-size: 14px;
+    }
+
+    #tagline{
+        font-size: 35px;
+    }
+
+    .toptier-galery img{
+        width: 20rem;
+        height: auto;
+    }
+}
